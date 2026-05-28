@@ -1,0 +1,29 @@
+read_gist:
+  name: Read Gist
+  description: >
+    Reads the raw text content of a Gist file and returns it in the response
+    variable. Use `response_variable` in your automation to capture the result.
+  target:
+    entity:
+      integration: github_gists
+      domain: sensor
+  fields: {}
+  response:
+    optional: false
+
+update_gist:
+  name: Update Gist
+  description: Overwrites the content of a Gist file with the provided text.
+  target:
+    entity:
+      integration: github_gists
+      domain: sensor
+  fields:
+    data:
+      name: Data
+      description: Text content to store in the gist. Replaces all existing content.
+      required: true
+      example: "temperature: 21.5\nhumidity: 60"
+      selector:
+        text:
+          multiline: true

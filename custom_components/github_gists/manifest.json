@@ -1,0 +1,12 @@
+{
+  "domain": "github_gists",
+  "name": "GitHub Gists",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["application_credentials"],
+  "documentation": "https://github.com/mkalnicki/ha-github-gists",
+  "iot_class": "cloud_polling",
+  "loggers": ["custom_components.github_gists"],
+  "requirements": [],
+  "version": "1.0.0"
+}
